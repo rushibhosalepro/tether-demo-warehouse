@@ -10,5 +10,4 @@ select
     unit_price,
     discount_pct,
     total_amount,
-    status
 from {{ source('raw', 'orders') }}
