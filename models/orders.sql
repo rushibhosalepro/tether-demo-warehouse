@@ -6,7 +6,6 @@ select
     order_id,
     customer_id,
     created_at,
-    quantity,
     unit_price,
     discount_pct,
     total_amount,
